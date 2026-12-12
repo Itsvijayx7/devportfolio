@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Length 1812 >> stream
+BT
+/F1 20 Tf 50 752 Td (Vijay Dodkey) Tj -50 -752 Td
+/F1 12 Tf 50 728 Td (Frontend Developer | React.js Developer | UI Enthusiast) Tj -50 -728 Td
+/F1 10 Tf 50 708 Td (Phone: 7224911383 | Email: vijaydodkey57@gmail.com | Betul, MP) Tj -50 -708 Td
+/F1 10 Tf 50 692 Td (GitHub: https://github.com/Itsvijayx7) Tj -50 -692 Td
+/F1 10 Tf 50 676 Td (LinkedIn: https://www.linkedin.com/in/vijay-dodkey-a21676305/) Tj -50 -676 Td
+/F1 10 Tf 50 660 Td (----------------------------------------------------------------------) Tj -50 -660 Td
+/F1 12 Tf 50 638 Td (CAREER OBJECTIVE) Tj -50 -638 Td
+/F1 10 Tf 50 620 Td (Frontend developer focused on building modern, responsive, and) Tj -50 -620 Td
+/F1 10 Tf 50 606 Td (accessible web applications using React.js, ES6+, and Tailwind CSS.) Tj -50 -606 Td
+/F1 12 Tf 50 578 Td (TECHNICAL SKILLS) Tj -50 -578 Td
+/F1 10 Tf 50 560 Td (Frontend: HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Bootstrap) Tj -50 -560 Td
+/F1 10 Tf 50 546 Td (Programming: JavaScript, C, C++, Python) Tj -50 -546 Td
+/F1 10 Tf 50 532 Td (Tools: Git, GitHub, VS Code, Figma, Chrome DevTools, Vercel) Tj -50 -532 Td
+/F1 10 Tf 50 518 Td (Concepts: Responsive Design, REST APIs, Component Architecture, A11y) Tj -50 -518 Td
+/F1 12 Tf 50 490 Td (PROJECTS \\(Editable Sample Entries - In Progress\\)) Tj -50 -490 Td
+/F1 10 Tf 50 472 Td (- ShopSphere \\(In Progress\\): E-commerce UI with cart & search filters) Tj -50 -472 Td
+/F1 10 Tf 50 458 Td (- Nexus Admin \\(In Progress\\): Analytics admin dashboard with charts) Tj -50 -458 Td
+/F1 10 Tf 50 444 Td (- Weather Application \\(In Progress\\): REST API weather forecast app) Tj -50 -444 Td
+/F1 12 Tf 50 416 Td (EDUCATION) Tj -50 -416 Td
+/F1 9 Tf 50 398 Td ([Update with your verified degree, college, branch & year in src/data/education.js]) Tj -50 -398 Td
+ET
+endstream endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2175
+%%EOF

@@ -40,7 +40,7 @@ A modern, responsive personal portfolio website built for a Frontend Developer u
 │   │   ├── project-nexus-admin.jpg
 │   │   └── project-weather-app.jpg
 │   ├── resume/
-│   │   └── DevPortfolio-Resume-Template.pdf
+│   │   └── Vijay-Dodkey-Resume.pdf
 │   ├── favicon.ico
 │   ├── favicon.svg
 │   ├── robots.txt
@@ -138,7 +138,7 @@ A modern, responsive personal portfolio website built for a Frontend Developer u
 Edit only the files inside `src/data/` and `public/`:
 
 1. **Personal Info & Socials**: Update `src/data/personalInfo.js` (`name`, `email`, `location`, `githubUsername`, `githubUrl`, `linkedinUrl`, `about`, and `heroCodeTabs`).
-2. **Resume PDF**: Replace `public/resume/DevPortfolio-Resume-Template.pdf` with your actual resume PDF and update `personalInfo.resume` in `src/data/personalInfo.js`.
+2. **Resume PDF**: Replace `public/resume/Vijay-Dodkey-Resume.pdf` with your actual resume PDF and update `personalInfo.resume` in `src/data/personalInfo.js`.
 3. **Profile & Project Images**: Replace files in `public/images/` or point paths to your own optimized `.jpg`/`.webp` assets.
 4. **Skills**: Edit `skillsData` in `src/data/skills.js` and choose `Beginner`, `Intermediate`, or `Advanced`.
 5. **Projects**: Edit `src/data/projects.js`. Keep `status: "In Progress"` for unfinished builds; change to `"Completed"` and add `liveUrl` + `githubUrl` once tested and deployed.

@@ -1,4 +1,4 @@
-import { ArrowUp, Mail, Terminal } from 'lucide-react';
+import { ArrowUp, Mail, Phone, Terminal } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa6';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { personalInfo } from '../../data/personalInfo';
@@ -40,6 +40,9 @@ export default function Footer() {
             </div>
             <p className="text-sm font-medium text-[var(--text-primary)]">
               {personalInfo.name} — {personalInfo.role}
+            </p>
+            <p className="font-mono text-xs text-[var(--text-muted)]">
+              {personalInfo.location} • {personalInfo.email}
             </p>
             <p className="text-sm text-[var(--text-secondary)] leading-relaxed max-w-md">
               {personalInfo.description}
@@ -103,6 +106,16 @@ export default function Footer() {
               >
                 <Mail className="h-4 w-4" />
               </a>
+              {personalInfo.phone && (
+                <a
+                  href={`tel:${personalInfo.phone}`}
+                  aria-label="Call phone number"
+                  title={`Call ${personalInfo.phone}`}
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors focus-ring"
+                >
+                  <Phone className="h-4 w-4" />
+                </a>
+              )}
             </div>
 
             <button

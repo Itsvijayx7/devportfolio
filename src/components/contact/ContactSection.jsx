@@ -9,6 +9,7 @@ import {
   Loader2,
   Mail,
   MapPin,
+  Phone,
   Send,
 } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa6';
@@ -38,6 +39,7 @@ export default function ContactSection() {
     feedback: '',
   });
   const [copiedEmail, setCopiedEmail] = useState(false);
+  const [copiedPhone, setCopiedPhone] = useState(false);
 
   const configStatus = getContactConfigStatus();
 
@@ -64,6 +66,17 @@ export default function ContactSection() {
       await navigator.clipboard.writeText(personalInfo.email);
       setCopiedEmail(true);
       window.setTimeout(() => setCopiedEmail(false), 2000);
+    } catch {
+      // Clipboard blocked
+    }
+  };
+
+  const handleCopyPhone = async () => {
+    if (!personalInfo.phone) return;
+    try {
+      await navigator.clipboard.writeText(personalInfo.phone);
+      setCopiedPhone(true);
+      window.setTimeout(() => setCopiedPhone(false), 2000);
     } catch {
       // Clipboard blocked
     }
@@ -161,6 +174,42 @@ export default function ContactSection() {
                 )}
               </button>
             </div>
+
+            {/* Phone Card */}
+            {personalInfo.phone && (
+              <div className="surface-card rounded-2xl p-5 flex items-start justify-between gap-4">
+                <div className="flex items-start gap-3.5 min-w-0">
+                  <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/12 border border-emerald-500/25 text-emerald-600 dark:text-emerald-400">
+                    <Phone className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <div className="min-w-0">
+                    <span className="font-mono text-xs uppercase tracking-wider text-[var(--text-muted)]">
+                      Phone
+                    </span>
+                    <a
+                      href={`tel:${personalInfo.phone}`}
+                      className="mt-0.5 block text-sm sm:text-base font-semibold text-[var(--text-primary)] hover:text-indigo-400 transition-colors focus-ring rounded"
+                    >
+                      {personalInfo.phone}
+                    </a>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={handleCopyPhone}
+                  aria-label="Copy phone number"
+                  title="Copy phone number"
+                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface-elevated)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer focus-ring"
+                >
+                  {copiedPhone ? (
+                    <Check className="h-4 w-4 text-emerald-400" />
+                  ) : (
+                    <Copy className="h-4 w-4" />
+                  )}
+                </button>
+              </div>
+            )}
 
             {/* LinkedIn Card */}
             <a

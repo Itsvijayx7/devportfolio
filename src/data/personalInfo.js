@@ -5,29 +5,30 @@
 
 export const personalInfo = {
   brandName: 'DevPortfolio',
-  name: '[Your Name]',
+  name: 'Vijay Dodkey',
   greeting: "HELLO, I'M A DEVELOPER",
   headline: 'Building Digital Experiences That Make an Impact.',
   role: 'Frontend Developer | React.js Developer | UI Enthusiast',
   description:
     'I build modern, responsive, and user-friendly web experiences using modern frontend technologies. I enjoy transforming ideas and designs into functional digital products.',
-  email: 'your.email@example.com',
-  location: 'Your City, Country (Remote Friendly)',
+  email: 'vijaydodkey57@gmail.com',
+  phone: '7224911383',
+  location: 'Betul, MP',
   availabilityLabel: 'Open to Frontend & React Opportunities',
-  githubUsername: '', // Add your GitHub username (e.g., "octocat") to auto-load your public repos
-  githubUrl: 'https://github.com/your-username',
-  linkedinUrl: 'https://linkedin.com/in/your-profile',
+  githubUsername: 'Itsvijayx7',
+  githubUrl: 'https://github.com/Itsvijayx7',
+  linkedinUrl: 'https://www.linkedin.com/in/vijay-dodkey-a21676305/',
   profileImage: '/images/profile-placeholder.jpg',
   profileImageAlt: 'Minimalist dark geometric developer illustration placeholder',
   resume: {
-    url: '/resume/DevPortfolio-Resume-Template.pdf',
-    fileName: 'DevPortfolio-Resume-Template.pdf',
+    url: '/resume/Vijay-Dodkey-Resume.pdf',
+    fileName: 'Vijay-Dodkey-Resume.pdf',
     label: 'Download Resume',
   },
   siteMeta: {
-    title: 'DevPortfolio | Frontend Developer & React.js Developer',
+    title: 'Vijay Dodkey | DevPortfolio — Frontend Developer',
     description:
-      'Personal portfolio showcasing frontend development skills, React projects, technical capabilities, education, and contact details.',
+      'Portfolio of Vijay Dodkey, a Frontend Developer from Betul, MP building responsive React.js web experiences.',
     siteUrl: import.meta.env?.VITE_SITE_URL || 'https://devportfolio.vercel.app',
   },
   about: {
@@ -82,10 +83,11 @@ export const personalInfo = {
       language: 'jsx',
       lines: [
         'const developer = {',
-        '  name: "[Your Name]",',
+        '  name: "Vijay Dodkey",',
         '  role: "Frontend Developer",',
+        '  location: "Betul, MP",',
         '  focus: ["React.js", "Tailwind CSS", "UI/UX"],',
-        '  mindset: "Build, test, refine, ship",',
+        '  github: "@Itsvijayx7",',
         '  availableForWork: true,',
         '};',
         '',

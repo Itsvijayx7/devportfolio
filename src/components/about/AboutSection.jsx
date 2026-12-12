@@ -47,8 +47,8 @@ export default function AboutSection() {
                   <span className="font-display font-bold text-lg text-[var(--text-primary)]">
                     {personalInfo.name}
                   </span>
-                  <span className="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-indigo-500/15 text-indigo-400 border border-indigo-500/25">
-                    Editable Profile
+                  <span className="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 border border-indigo-500/25">
+                    {personalInfo.location}
                   </span>
                 </div>
                 <p className="text-sm text-[var(--text-secondary)]">{personalInfo.role}</p>
