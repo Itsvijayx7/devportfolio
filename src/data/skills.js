@@ -8,9 +8,9 @@
  */
 
 export const PROFICIENCY_LEVELS = {
-  Beginner: { label: 'Beginner', segments: 1, colorClass: 'bg-sky-400' },
-  Intermediate: { label: 'Intermediate', segments: 2, colorClass: 'bg-indigo-400' },
-  Advanced: { label: 'Advanced', segments: 3, colorClass: 'bg-emerald-400' },
+  Beginner: { label: 'Beginner', segments: 1, colorClass: 'bg-[#9A9389]' },
+  Intermediate: { label: 'Intermediate', segments: 2, colorClass: 'bg-[#C5A46D]' },
+  Advanced: { label: 'Advanced', segments: 3, colorClass: 'bg-[#E5CFA2]' },
 };
 
 export const skillCategories = [

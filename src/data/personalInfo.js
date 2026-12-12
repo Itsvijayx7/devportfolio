@@ -18,15 +18,16 @@ export const personalInfo = {
   githubUsername: 'Itsvijayx7',
   githubUrl: 'https://github.com/Itsvijayx7',
   linkedinUrl: 'https://www.linkedin.com/in/vijay-dodkey-a21676305/',
-  profileImage: '/images/profile-placeholder.jpg',
-  profileImageAlt: 'Minimalist dark geometric developer illustration placeholder',
+  profileImage: '/images/profile-photo.webp',
+  aboutProfileImage: '/images/profile-photo-about.webp',
+  profileImageAlt: 'Monochrome editorial portrait of Vijay Dodkey',
   resume: {
     url: '/resume/Vijay-Dodkey-Resume.pdf',
     fileName: 'Vijay-Dodkey-Resume.pdf',
     label: 'Download Resume',
   },
   siteMeta: {
-    title: 'Vijay Dodkey | DevPortfolio — Frontend Developer',
+    title: 'Vijay Dodkey | Frontend Developer & UI Architect',
     description:
       'Portfolio of Vijay Dodkey, a Frontend Developer from Betul, MP building responsive React.js web experiences.',
     siteUrl: import.meta.env?.VITE_SITE_URL || 'https://devportfolio.vercel.app',

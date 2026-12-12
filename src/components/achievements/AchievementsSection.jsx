@@ -17,7 +17,6 @@ export default function AchievementsSection() {
     []
   );
 
-  // Per requirements: display this section ONLY when verified information is available.
   if (verifiedItems.length === 0) {
     return null;
   }
@@ -28,10 +27,10 @@ export default function AchievementsSection() {
       : verifiedItems.filter((item) => item.category === selectedCategory);
 
   return (
-    <section id="achievements" className="py-20 sm:py-24 border-b border-[var(--border-subtle)]">
+    <section id="achievements" className="py-20 sm:py-28 border-b border-[var(--border-subtle)]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="06 // Achievements"
+          eyebrow="06 — Achievements"
           title="Verified Milestones & Recognition"
           description="Documented coding milestones, competitions, hackathons, and verified contributions."
         />
@@ -46,7 +45,7 @@ export default function AchievementsSection() {
                 onClick={() => setSelectedCategory(category)}
                 className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors cursor-pointer focus-ring ${
                   active
-                    ? 'bg-indigo-600 text-white border-indigo-600'
+                    ? 'bg-[var(--accent-primary)] text-[#090909] border-[var(--accent-primary)] font-semibold'
                     : 'bg-[var(--bg-surface)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:text-[var(--text-primary)]'
                 }`}
               >
@@ -71,7 +70,7 @@ export default function AchievementsSection() {
             >
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-500/12 border border-indigo-500/25 text-indigo-400">
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--accent-primary)]/12 border border-[var(--border-subtle)] text-[var(--accent-primary)]">
                     <Trophy className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <span className="font-mono text-[11px] px-2.5 py-0.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface-elevated)] text-[var(--text-secondary)]">
@@ -79,7 +78,7 @@ export default function AchievementsSection() {
                   </span>
                 </div>
 
-                <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
+                <h3 className="font-display text-lg font-semibold text-[var(--text-primary)]">
                   {item.title}
                 </h3>
                 <p className="font-mono text-xs text-[var(--text-muted)]">
@@ -95,7 +94,7 @@ export default function AchievementsSection() {
                   href={item.proofUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 font-mono text-xs text-indigo-400 hover:text-indigo-300 focus-ring rounded"
+                  className="inline-flex items-center gap-1.5 font-mono text-xs text-[var(--accent-primary)] hover:underline focus-ring rounded"
                 >
                   <span>View Credential / Proof</span>
                   <ExternalLink className="h-3.5 w-3.5" />

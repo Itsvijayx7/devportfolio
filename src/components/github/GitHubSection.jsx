@@ -47,11 +47,11 @@ export default function GitHubSection() {
   };
 
   return (
-    <section id="github" className="py-20 sm:py-24 border-b border-[var(--border-subtle)]">
+    <section id="github" className="py-20 sm:py-28 border-b border-[var(--border-subtle)]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
           <SectionHeader
-            eyebrow="07 // GitHub Activity"
+            eyebrow="07 — GitHub Activity"
             title="Open-Source Footprint & Repositories"
             description="Powered directly by GitHub's public REST API with real loading, error, and fallback states—no fabricated statistics."
             className="mb-0"
@@ -61,12 +61,10 @@ export default function GitHubSection() {
             href={data?.profile?.html_url || personalInfo.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 self-start lg:self-auto rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2.5 text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-elevated)] transition-colors focus-ring"
+            className="inline-flex items-center gap-2 self-start lg:self-auto rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2.5 text-sm font-medium text-[var(--text-primary)] hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)] transition-colors focus-ring"
           >
             <FaGithub className="h-4 w-4" />
-            <span>
-              {username ? `@${username} on GitHub` : 'View GitHub Profile'}
-            </span>
+            <span>{username ? `@${username} on GitHub` : 'View GitHub Profile'}</span>
             <ExternalLink className="h-3.5 w-3.5 text-[var(--text-muted)]" />
           </a>
         </div>
@@ -86,8 +84,8 @@ export default function GitHubSection() {
               value={inputHandle}
               onChange={(e) => setInputHandle(e.target.value)}
               aria-label="GitHub username"
-              placeholder="Enter a GitHub username to fetch live public stats (e.g., vercel)..."
-              className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface-elevated)] pl-10 pr-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-indigo-500 focus:outline-none"
+              placeholder="Enter a GitHub username to fetch live public stats (e.g., Itsvijayx7)..."
+              className="w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface-elevated)] pl-10 pr-4 py-2.5 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-primary)] focus:outline-none"
             />
           </div>
 
@@ -95,7 +93,7 @@ export default function GitHubSection() {
             <button
               type="submit"
               disabled={!inputHandle.trim() || status === 'loading'}
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed transition-colors cursor-pointer focus-ring"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--accent-primary)] px-4 py-2.5 text-sm font-semibold text-[#090909] hover:bg-[var(--accent-primary-hover)] disabled:opacity-50 disabled:cursor-not-allowed transition-colors cursor-pointer focus-ring"
             >
               {status === 'loading' ? (
                 <>
@@ -121,7 +119,7 @@ export default function GitHubSection() {
           </div>
         </form>
 
-        {/* State 1: Unconfigured Default (No fabricated stats) */}
+        {/* State 1: Unconfigured Default */}
         {status === 'unconfigured' && (
           <motion.div
             variants={fadeInUp}
@@ -131,19 +129,17 @@ export default function GitHubSection() {
             className="surface-card rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6"
           >
             <div className="space-y-2 max-w-2xl">
-              <div className="inline-flex items-center gap-2 font-mono text-xs text-indigo-400">
+              <div className="inline-flex items-center gap-2 font-mono text-xs text-[var(--accent-primary)]">
                 <FaGithub className="h-4 w-4" />
                 <span>GitHub Username Not Configured</span>
               </div>
-              <h3 className="font-display text-lg font-bold text-[var(--text-primary)]">
+              <h3 className="font-display text-lg font-semibold text-[var(--text-primary)]">
                 Connect Your Live GitHub Public Stats
               </h3>
               <p className="text-sm text-[var(--text-secondary)] leading-relaxed">
-                Set <code className="font-mono text-indigo-400">githubUsername</code> and{' '}
-                <code className="font-mono text-indigo-400">githubUrl</code> in{' '}
-                <code className="font-mono text-indigo-400">src/data/personalInfo.js</code> to
-                automatically load your public repositories, language distribution, and recent
-                public events—or enter any GitHub username above to test the live API integration.
+                Set <code className="font-mono text-[var(--accent-primary)]">githubUsername</code>{' '}
+                in <code className="font-mono text-[var(--accent-primary)]">src/data/personalInfo.js</code>{' '}
+                or enter any GitHub username above to test the live API integration.
               </p>
             </div>
 
@@ -151,7 +147,7 @@ export default function GitHubSection() {
               href={personalInfo.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-elevated)] px-5 py-3 text-sm font-semibold text-[var(--text-primary)] hover:border-indigo-500/50 transition-colors shrink-0 focus-ring"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-elevated)] px-5 py-3 text-sm font-semibold text-[var(--text-primary)] hover:border-[var(--accent-primary)] transition-colors shrink-0 focus-ring"
             >
               <FaGithub className="h-4 w-4" />
               <span>Open GitHub Profile</span>
@@ -164,10 +160,7 @@ export default function GitHubSection() {
         {status === 'loading' && (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4" aria-busy="true">
             {[1, 2, 3].map((item) => (
-              <div
-                key={item}
-                className="surface-card rounded-2xl p-6 space-y-3 animate-pulse"
-              >
+              <div key={item} className="surface-card rounded-2xl p-6 space-y-3 animate-pulse">
                 <div className="h-4 w-1/3 rounded bg-[var(--bg-surface-elevated)]" />
                 <div className="h-8 w-1/2 rounded bg-[var(--bg-surface-elevated)]" />
                 <div className="h-3 w-full rounded bg-[var(--bg-surface-elevated)]" />
@@ -180,12 +173,12 @@ export default function GitHubSection() {
         {status === 'error' && (
           <div
             role="alert"
-            className="surface-card rounded-2xl p-6 border-rose-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            className="surface-card rounded-2xl p-6 border-rose-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
           >
             <div className="flex items-start gap-3">
               <AlertCircle className="h-5 w-5 text-rose-400 shrink-0 mt-0.5" />
               <div>
-                <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
+                <h3 className="font-display text-base font-semibold text-[var(--text-primary)]">
                   Unable to Load GitHub Data
                 </h3>
                 <p className="text-sm text-[var(--text-secondary)] mt-0.5">{error}</p>
@@ -210,26 +203,34 @@ export default function GitHubSection() {
             {/* Repository Statistics Cards */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="surface-card rounded-2xl p-5">
-                <span className="font-mono text-xs text-[var(--text-muted)]">Public Repos</span>
-                <p className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">
+                <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--text-muted)]">
+                  Public Repos
+                </span>
+                <p className="mt-1.5 font-display text-3xl font-semibold text-[var(--text-primary)]">
                   {data.totalRepos}
                 </p>
               </div>
               <div className="surface-card rounded-2xl p-5">
-                <span className="font-mono text-xs text-[var(--text-muted)]">Total Stars</span>
-                <p className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">
+                <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--text-muted)]">
+                  Total Stars
+                </span>
+                <p className="mt-1.5 font-display text-3xl font-semibold text-[var(--accent-primary)]">
                   {data.totalStars}
                 </p>
               </div>
               <div className="surface-card rounded-2xl p-5">
-                <span className="font-mono text-xs text-[var(--text-muted)]">Total Forks</span>
-                <p className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">
+                <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--text-muted)]">
+                  Total Forks
+                </span>
+                <p className="mt-1.5 font-display text-3xl font-semibold text-[var(--text-primary)]">
                   {data.totalForks}
                 </p>
               </div>
               <div className="surface-card rounded-2xl p-5">
-                <span className="font-mono text-xs text-[var(--text-muted)]">Followers</span>
-                <p className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">
+                <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--text-muted)]">
+                  Followers
+                </span>
+                <p className="mt-1.5 font-display text-3xl font-semibold text-[var(--text-primary)]">
                   {data.profile.followers ?? 0}
                 </p>
               </div>
@@ -238,7 +239,7 @@ export default function GitHubSection() {
             {/* Language Distribution & Recent Activity */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
               <div className="lg:col-span-6 surface-card rounded-2xl p-6 space-y-4">
-                <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
+                <h3 className="font-display text-lg font-semibold text-[var(--text-primary)]">
                   Language Distribution
                 </h3>
                 {data.languages.length === 0 ? (
@@ -283,8 +284,11 @@ export default function GitHubSection() {
 
               <div className="lg:col-span-6 surface-card rounded-2xl p-6 space-y-4">
                 <div className="flex items-center gap-2">
-                  <Activity className="h-4 w-4 text-emerald-400" aria-hidden="true" />
-                  <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
+                  <Activity
+                    className="h-4 w-4 text-[var(--accent-primary)]"
+                    aria-hidden="true"
+                  />
+                  <h3 className="font-display text-lg font-semibold text-[var(--text-primary)]">
                     Recent Public Contribution Activity
                   </h3>
                 </div>
@@ -300,7 +304,9 @@ export default function GitHubSection() {
                         className="flex items-center justify-between gap-3 text-xs border-b border-[var(--border-subtle)] pb-2 last:border-b-0 last:pb-0"
                       >
                         <div className="min-w-0">
-                          <span className="font-mono text-indigo-400 mr-2">{event.type}</span>
+                          <span className="font-mono text-[var(--accent-primary)] mr-2">
+                            {event.type}
+                          </span>
                           <span className="text-[var(--text-primary)] truncate">
                             {event.repoName}
                           </span>
@@ -329,8 +335,8 @@ export default function GitHubSection() {
                     <div>
                       <div className="flex items-center justify-between gap-2">
                         <div className="flex items-center gap-2 min-w-0">
-                          <BookMarked className="h-4 w-4 text-indigo-400 shrink-0" />
-                          <h4 className="font-display text-sm font-bold text-[var(--text-primary)] truncate">
+                          <BookMarked className="h-4 w-4 text-[var(--accent-primary)] shrink-0" />
+                          <h4 className="font-display text-base font-semibold text-[var(--text-primary)] truncate">
                             {repo.name}
                           </h4>
                         </div>
@@ -345,7 +351,7 @@ export default function GitHubSection() {
                       <span>{repo.language || 'Code'}</span>
                       <div className="flex items-center gap-3">
                         <span className="inline-flex items-center gap-1">
-                          <Star className="h-3.5 w-3.5 text-amber-400" />
+                          <Star className="h-3.5 w-3.5 text-[var(--accent-primary)]" />
                           {repo.stargazers_count}
                         </span>
                         <span className="inline-flex items-center gap-1">

@@ -7,18 +7,18 @@ export default function NotFoundPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-28 text-center space-y-6">
       <Helmet>
-        <title>404 — Page Not Found | {personalInfo.brandName}</title>
+        <title>404 — Page Not Found | {personalInfo.name}</title>
       </Helmet>
 
-      <div className="mx-auto inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-500/12 border border-indigo-500/25 text-indigo-400">
+      <div className="mx-auto inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--accent-primary)]/12 border border-[var(--border-strong)] text-[var(--accent-primary)]">
         <Compass className="h-7 w-7" aria-hidden="true" />
       </div>
 
       <div className="space-y-2">
-        <p className="font-mono text-xs font-semibold uppercase tracking-widest text-indigo-400">
+        <p className="font-mono text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent-primary)]">
           Error 404
         </p>
-        <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-[var(--text-primary)]">
+        <h1 className="font-display text-3xl sm:text-5xl font-semibold text-[var(--text-primary)]">
           Page Not Found
         </h1>
         <p className="text-base text-[var(--text-secondary)] max-w-md mx-auto">
@@ -30,7 +30,7 @@ export default function NotFoundPage() {
       <div className="pt-2">
         <Link
           to="/"
-          className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-500 transition-colors focus-ring"
+          className="inline-flex items-center gap-2 rounded-xl bg-[var(--accent-primary)] px-5 py-3 text-sm font-semibold text-[#090909] hover:bg-[var(--accent-primary-hover)] transition-colors focus-ring"
         >
           <ArrowLeft className="h-4 w-4" />
           <span>Return Home</span>

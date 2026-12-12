@@ -20,16 +20,20 @@ export default function InteractiveCodeWindow() {
   };
 
   return (
-    <div className="rounded-2xl border border-[var(--border-subtle)] bg-[#0D0E13] text-zinc-100 shadow-2xl overflow-hidden">
+    <div className="rounded-2xl border border-[var(--border-subtle)] bg-[#0E0E0E] text-[#F5F0E8] shadow-2xl overflow-hidden">
       {/* Window Chrome & File Tabs */}
-      <div className="flex items-center justify-between gap-2 border-b border-white/10 bg-[#14161E] px-3.5 py-2.5">
+      <div className="flex items-center justify-between gap-2 border-b border-[var(--border-subtle)] bg-[#141414] px-3.5 py-2.5">
         <div className="flex items-center gap-1.5 shrink-0" aria-hidden="true">
-          <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80" />
-          <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
-          <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#C5A46D]/75" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#A6A19A]/45" />
+          <span className="h-2.5 w-2.5 rounded-full bg-[#F5F0E8]/30" />
         </div>
 
-        <div className="flex items-center gap-1 overflow-x-auto no-scrollbar" role="tablist" aria-label="Code snippets">
+        <div
+          className="flex items-center gap-1 overflow-x-auto no-scrollbar"
+          role="tablist"
+          aria-label="Developer profile code snippets"
+        >
           {tabs.map((tab) => {
             const selected = tab.id === activeTab.id;
             return (
@@ -41,8 +45,8 @@ export default function InteractiveCodeWindow() {
                 onClick={() => setActiveTabId(tab.id)}
                 className={`px-2.5 py-1 rounded-md font-mono text-[11px] whitespace-nowrap transition-colors cursor-pointer focus-ring ${
                   selected
-                    ? 'bg-indigo-500/20 text-indigo-300 border border-indigo-400/30'
-                    : 'text-zinc-400 hover:text-zinc-200 hover:bg-white/5'
+                    ? 'bg-[#C5A46D]/18 text-[#DFCFAF] border border-[#C5A46D]/40'
+                    : 'text-[#A6A19A] hover:text-[#F5F0E8] hover:bg-white/5'
                 }`}
               >
                 {tab.filename}
@@ -56,12 +60,12 @@ export default function InteractiveCodeWindow() {
           onClick={handleCopy}
           aria-label="Copy code snippet"
           title="Copy code snippet"
-          className="inline-flex items-center gap-1 rounded-md px-2 py-1 font-mono text-[11px] text-zinc-400 hover:text-zinc-100 hover:bg-white/10 transition-colors shrink-0 cursor-pointer focus-ring"
+          className="inline-flex items-center gap-1 rounded-md px-2 py-1 font-mono text-[11px] text-[#A6A19A] hover:text-[#F5F0E8] hover:bg-white/10 transition-colors shrink-0 cursor-pointer focus-ring"
         >
           {copied ? (
             <>
-              <Check className="h-3.5 w-3.5 text-emerald-400" />
-              <span className="hidden sm:inline text-emerald-300">Copied</span>
+              <Check className="h-3.5 w-3.5 text-[#C5A46D]" />
+              <span className="hidden sm:inline text-[#DFCFAF]">Copied</span>
             </>
           ) : (
             <>
@@ -78,14 +82,14 @@ export default function InteractiveCodeWindow() {
           <code>
             {activeTab.lines.map((line, index) => (
               <div key={`${activeTab.id}-${index}`} className="flex items-start gap-4">
-                <span className="select-none text-zinc-600 w-5 text-right shrink-0">
+                <span className="select-none text-[#78736C] w-5 text-right shrink-0">
                   {index + 1}
                 </span>
-                <span className="text-zinc-200 whitespace-pre">
+                <span className="text-[#F5F0E8]/90 whitespace-pre">
                   {line.includes(':') ? (
                     <>
-                      <span className="text-indigo-300">{line.split(':')[0]}:</span>
-                      <span className="text-cyan-200">{line.slice(line.indexOf(':') + 1)}</span>
+                      <span className="text-[#C5A46D]">{line.split(':')[0]}:</span>
+                      <span className="text-[#E6DEC8]">{line.slice(line.indexOf(':') + 1)}</span>
                     </>
                   ) : (
                     line

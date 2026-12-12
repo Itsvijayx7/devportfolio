@@ -41,6 +41,7 @@ export default function HomePage() {
         <meta property="og:description" content={personalInfo.siteMeta.description} />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={personalInfo.siteMeta.siteUrl} />
+        <meta property="og:image" content={`${personalInfo.siteMeta.siteUrl}${personalInfo.profileImage}`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={personalInfo.siteMeta.title} />
         <meta name="twitter:description" content={personalInfo.siteMeta.description} />

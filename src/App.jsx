@@ -8,6 +8,7 @@ import Navbar, { NAV_ITEMS } from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import ScrollProgress from './components/common/ScrollProgress';
 import BackToTop from './components/common/BackToTop';
+import CustomCursor from './components/common/CustomCursor';
 import HomePage from './pages/HomePage';
 
 const ProjectDetailsPage = lazy(() => import('./pages/ProjectDetailsPage'));
@@ -31,6 +32,7 @@ function AppShell() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+      <CustomCursor />
       <ScrollProgress />
       <Navbar theme={theme} toggleTheme={toggleTheme} activeSection={activeSection} />
 

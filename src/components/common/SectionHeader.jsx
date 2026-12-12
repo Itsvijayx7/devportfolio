@@ -16,27 +16,27 @@ export default function SectionHeader({
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.25 }}
-      className={`max-w-2xl mb-12 ${alignment} ${className}`}
+      className={`max-w-2xl mb-14 ${alignment} ${className}`}
     >
       {eyebrow ? (
         <div
-          className={`inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] mb-4 ${
-            align === 'center' ? 'mx-auto' : ''
+          className={`inline-flex items-center gap-3 mb-4 ${
+            align === 'center' ? 'justify-center' : ''
           }`}
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-indigo-500" aria-hidden="true" />
-          <span className="font-mono text-xs font-medium tracking-wider uppercase text-[var(--text-secondary)]">
+          <span className="h-[1px] w-7 bg-[var(--accent-primary)]/70" aria-hidden="true" />
+          <span className="font-mono text-[11px] font-medium tracking-[0.22em] uppercase text-[var(--accent-primary)]">
             {eyebrow}
           </span>
         </div>
       ) : null}
 
-      <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--text-primary)] leading-[1.15]">
+      <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold tracking-tight text-[var(--text-primary)] leading-[1.12]">
         {title}
       </h2>
 
       {description ? (
-        <p className="mt-3.5 text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed">
+        <p className="mt-4 text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
           {description}
         </p>
       ) : null}

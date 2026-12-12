@@ -6,9 +6,9 @@ import SectionHeader from '../common/SectionHeader';
 import SkillIcon from '../common/SkillIcon';
 
 const BADGE_CLASSES = {
-  Beginner: 'bg-sky-500/12 text-sky-700 dark:text-sky-400 border-sky-500/30',
-  Intermediate: 'bg-indigo-500/12 text-indigo-600 dark:text-indigo-400 border-indigo-500/30',
-  Advanced: 'bg-emerald-500/12 text-emerald-700 dark:text-emerald-400 border-emerald-500/30',
+  Beginner: 'bg-[#9A9389]/12 text-[var(--text-secondary)] border-[var(--border-subtle)]',
+  Intermediate: 'bg-[#C5A46D]/12 text-[var(--accent-primary)] border-[var(--border-subtle)]',
+  Advanced: 'bg-[#C5A46D]/22 text-[var(--accent-primary)] border-[var(--border-strong)]',
 };
 
 export default function SkillsSection() {
@@ -20,13 +20,13 @@ export default function SkillsSection() {
   }, [activeCategory]);
 
   return (
-    <section id="skills" className="py-20 sm:py-24 border-b border-[var(--border-subtle)]">
+    <section id="skills" className="py-20 sm:py-28 border-b border-[var(--border-subtle)]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
           <SectionHeader
-            eyebrow="02 // Technical Skills"
-            title="Tools, Languages & Engineering Foundations"
-            description="Organized across frontend craft, core programming, developer tooling, and architectural concepts. Proficiency levels are editable in src/data/skills.js."
+            eyebrow="02 — Technical Skills"
+            title="Tools, Languages & Engineering Craft"
+            description="Organized across frontend development, core programming, tooling, and architectural foundations. Proficiency labels remain editable in src/data/skills.js."
             className="mb-0"
           />
 
@@ -47,15 +47,15 @@ export default function SkillsSection() {
                   onClick={() => setActiveCategory(category.id)}
                   className={`relative px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-colors cursor-pointer focus-ring ${
                     selected
-                      ? 'text-white'
+                      ? 'text-[#090909]'
                       : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
                   }`}
                 >
                   {selected && (
                     <motion.span
                       layoutId="skill-tab-pill"
-                      transition={{ type: 'spring', stiffness: 360, damping: 32 }}
-                      className="absolute inset-0 rounded-lg bg-indigo-600 -z-0"
+                      transition={{ type: 'spring', stiffness: 340, damping: 32 }}
+                      className="absolute inset-0 rounded-lg bg-[var(--accent-primary)] -z-0"
                     />
                   )}
                   <span className="relative z-10">{category.label}</span>
@@ -79,7 +79,7 @@ export default function SkillsSection() {
                   initial={{ opacity: 0, scale: 0.96, y: 10 }}
                   animate={{ opacity: 1, scale: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.96 }}
-                  transition={{ duration: 0.25, ease: smoothEase }}
+                  transition={{ duration: 0.28, ease: smoothEase }}
                   whileHover={{ y: -3 }}
                   className="surface-card rounded-2xl p-5 flex flex-col justify-between gap-4"
                 >
@@ -90,10 +90,10 @@ export default function SkillsSection() {
                           <SkillIcon iconKey={skill.iconKey} className="h-5 w-5" />
                         </div>
                         <div>
-                          <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
+                          <h3 className="font-display text-lg font-semibold text-[var(--text-primary)]">
                             {skill.name}
                           </h3>
-                          <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--text-muted)]">
+                          <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[var(--text-muted)]">
                             {skill.category}
                           </span>
                         </div>
@@ -112,10 +112,10 @@ export default function SkillsSection() {
                   </div>
 
                   {/* 3-Tier Animated Proficiency Indicator (No fabricated percentages) */}
-                  <div className="pt-2 border-t border-[var(--border-subtle)]">
+                  <div className="pt-2.5 border-t border-[var(--border-subtle)]">
                     <div className="flex items-center justify-between text-[11px] font-mono text-[var(--text-muted)] mb-1.5">
-                      <span>Proficiency Level</span>
-                      <span>{level.label}</span>
+                      <span>Proficiency</span>
+                      <span className="text-[var(--accent-primary)]">{level.label}</span>
                     </div>
                     <div
                       className="grid grid-cols-3 gap-1.5"
