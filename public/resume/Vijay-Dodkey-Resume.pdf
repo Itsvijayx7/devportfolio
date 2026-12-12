@@ -3,7 +3,7 @@
 2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
 3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >> endobj
 4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
-5 0 obj << /Length 1812 >> stream
+5 0 obj << /Length 1937 >> stream
 BT
 /F1 20 Tf 50 752 Td (Vijay Dodkey) Tj -50 -752 Td
 /F1 12 Tf 50 728 Td (Frontend Developer | React.js Developer | UI Enthusiast) Tj -50 -728 Td
@@ -19,12 +19,14 @@ BT
 /F1 10 Tf 50 546 Td (Programming: JavaScript, C, C++, Python) Tj -50 -546 Td
 /F1 10 Tf 50 532 Td (Tools: Git, GitHub, VS Code, Figma, Chrome DevTools, Vercel) Tj -50 -532 Td
 /F1 10 Tf 50 518 Td (Concepts: Responsive Design, REST APIs, Component Architecture, A11y) Tj -50 -518 Td
-/F1 12 Tf 50 490 Td (PROJECTS \\(Editable Sample Entries - In Progress\\)) Tj -50 -490 Td
-/F1 10 Tf 50 472 Td (- ShopSphere \\(In Progress\\): E-commerce UI with cart & search filters) Tj -50 -472 Td
-/F1 10 Tf 50 458 Td (- Nexus Admin \\(In Progress\\): Analytics admin dashboard with charts) Tj -50 -458 Td
-/F1 10 Tf 50 444 Td (- Weather Application \\(In Progress\\): REST API weather forecast app) Tj -50 -444 Td
-/F1 12 Tf 50 416 Td (EDUCATION) Tj -50 -416 Td
-/F1 9 Tf 50 398 Td ([Update with your verified degree, college, branch & year in src/data/education.js]) Tj -50 -398 Td
+/F1 12 Tf 50 490 Td (PROJECTS) Tj -50 -490 Td
+/F1 10 Tf 50 472 Td (- ShopSphere \\(Completed\\): React, Redux Toolkit, Tailwind, Zod) Tj -50 -472 Td
+/F1 9 Tf 50 458 Td (  Live: https://shop-sphere-five-bay.vercel.app) Tj -50 -458 Td
+/F1 10 Tf 50 442 Td (- Nexus Admin \\(Completed\\): React, Redux Toolkit, Recharts, Tailwind) Tj -50 -442 Td
+/F1 9 Tf 50 428 Td (  Live: https://nexus-admin-dashboard-lime.vercel.app) Tj -50 -428 Td
+/F1 10 Tf 50 412 Td (- Weather Application \\(In Progress\\): JavaScript, React.js, REST API) Tj -50 -412 Td
+/F1 12 Tf 50 384 Td (EDUCATION) Tj -50 -384 Td
+/F1 9 Tf 50 366 Td ([Update with your verified degree, college, branch & year in src/data/education.js]) Tj -50 -366 Td
 ET
 endstream endobj
 xref
@@ -37,5 +39,5 @@ xref
 0000000311 00000 n 
 trailer << /Size 6 /Root 1 0 R >>
 startxref
-2175
+2300
 %%EOF

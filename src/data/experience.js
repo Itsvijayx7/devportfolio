@@ -48,12 +48,21 @@ export const experienceTracks = [
       },
       {
         id: 'track-core-apps',
-        title: 'ShopSphere, Nexus Admin & Weather App',
-        subtitle: 'Practical Frontend Builds • In Progress',
+        title: 'ShopSphere & Nexus Admin',
+        subtitle: 'Completed & Deployed on Vercel • React.js, Redux Toolkit, Tailwind CSS, Recharts',
+        status: 'Completed',
+        description:
+          'Built and deployed production-style React storefront and SaaS admin dashboard applications featuring Redux Toolkit state, Recharts analytics, Zod validation, and Vitest specs.',
+        technologies: ['React.js', 'Redux Toolkit', 'Tailwind CSS', 'Recharts'],
+      },
+      {
+        id: 'track-weather-app',
+        title: 'Weather Application',
+        subtitle: 'Practical Frontend Build • In Progress',
         status: 'In Progress',
         description:
-          'Developing real-world interfaces across e-commerce state management, dashboard data visualization, and REST API weather integration.',
-        technologies: ['React.js', 'JavaScript', 'REST API', 'Tailwind CSS'],
+          'Developing an API-driven weather forecast interface focused on clean async state handling, loading states, and responsive visual layouts.',
+        technologies: ['JavaScript', 'React.js', 'REST API'],
       },
     ],
   },

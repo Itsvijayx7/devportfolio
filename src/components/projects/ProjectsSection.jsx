@@ -26,7 +26,7 @@ export default function ProjectsSection() {
           <SectionHeader
             eyebrow="04 — Projects Showcase"
             title="Selected Builds & Engineering Work"
-            description="Sample portfolio builds managed from src/data/projects.js. Unfinished builds display an honest In Progress status until deployed and tested."
+            description="Selected React and frontend applications featuring live Vercel deployments, GitHub repositories, and active builds."
             className="mb-0"
           />
 
